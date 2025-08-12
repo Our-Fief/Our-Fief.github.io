@@ -79,9 +79,9 @@ nav a:focus {
 /* Sections */
 section {
   background: #1e1e2f;
-  margin-top: 40px;
+  margin-top: 0px;
   padding: 30px 25px;
-  border-radius: 10px;
+  border-radius: 0px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.6);
 }
 
