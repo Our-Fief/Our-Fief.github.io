@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our Fief — Your Worlds, Your Stories</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Our Fief</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#merch">Merch</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Building Worlds Together</h2>
+            <p>Games, stories, and gear for our shared digital fiefdom.</p>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>About Us</h2>
+        <p>
+            Our Fief is a game and media company focused on creating immersive worlds
+            that invite you to share ownership and shape your experience. 
+            We develop and publish video games, comics, films, and more to bring our shared stories to life.
+        </p>
+    </section>
+
+    <section id="philosophy" class="container">
+        <h2>Our Vision & Values</h2>
+        <p>
+            At Our Fief, we blend the best game mechanics from legendary titles of the past
+            into new worlds we create — crafting games that are stories just as much as they are
+            experiences. Every project is built on these guiding gems:
+        </p>
+        <ul class="values-list">
+            <li><strong>Customization</strong> - Forge your own identity, shape your story.</li>
+            <li><strong>Immersion</strong> - Worlds that live and breathe with you.</li>
+            <li><strong>Mastery</strong> - Skill, progression, and meaningful growth.</li>
+            <li><strong>Connection</strong> - Multiplayer experiences, shared adventures.</li>
+            <li><strong>Endless Possibilities</strong> - Creation without limits, where players define the rules.</li>
+            <li><strong>Exploration</strong> - Exploring means something, and players are rewarded.</li>
+        </ul>
+        <p>
+            Our games are for players who crave deep, immersive worlds where every action matters,
+            and every choice leaves a mark. We believe in crafting experiences that aren't just
+            games, but a shared domain, stories players can own and proudly share.
+        </p>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Projects</h2>
+        <div class="project-list" id="project-list">
+        </div>
+    </section>
+
+    <section id="merch" class="container">
+        <h2>Merchandise</h2>
+        <p>Stay tuned for exclusive t-shirts, plushies, and other gear coming soon!</p>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact</h2>
+        <p>Questions? Collaborations? Reach out!</p>
+        <form action="mailto:contact@ourfief.com" method="post" enctype="text/plain">
+            <label for="name">Name:</label><br/>
+            <input type="text" id="name" name="name" required /><br/>
+            <label for="email">Email:</label><br/>
+            <input type="email" id="email" name="email" required /><br/>
+            <label for="message">Message:</label><br/>
+            <textarea id="message" name="message" rows="4" required></textarea><br/>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Our Fief. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="scripts/projects.js"></script>
+</body>
+</html>
