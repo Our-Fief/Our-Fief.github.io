@@ -78,7 +78,25 @@ function makeBox(game, { inViewer = false } = {}) {
   box.appendChild(front);
 
   if (inViewer) box.classList.add('box-large');
+  trackTilt(box);
   return box;
+}
+
+// The box turns toward the cursor while it hovers over it.
+const TILT_DEGREES = 18;
+
+function trackTilt(box) {
+  box.addEventListener('pointermove', e => {
+    const r = box.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    box.style.setProperty('--ry', `${(x * TILT_DEGREES).toFixed(2)}deg`);
+    box.style.setProperty('--rx', `${(-y * TILT_DEGREES).toFixed(2)}deg`);
+  });
+  box.addEventListener('pointerleave', () => {
+    box.style.setProperty('--ry', '0deg');
+    box.style.setProperty('--rx', '0deg');
+  });
 }
 
 function renderShelf(games) {

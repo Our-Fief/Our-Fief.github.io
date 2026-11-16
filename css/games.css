@@ -40,7 +40,7 @@
 
 .shelf-item:hover .box,
 .shelf-item:focus-visible .box {
-  transform: translateY(-6px) rotate(-1.5deg);
+  translate: 0 -6px;
 }
 
 .shelf-item:focus-visible {
@@ -68,9 +68,30 @@
   width: min(200px, 100%);
   aspect-ratio: 5 / 7;
   container-type: inline-size;
-  transition: transform 0.4s ease;
-  filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.7));
+  /* A real box: front cover, spine, top and bottom share one 3D space.
+     Rest at a three-quarter angle; --rx/--ry are set from the cursor. */
+  --depth: 7cqw;
+  --rx: 0deg;
+  --ry: 0deg;
+  transform-style: preserve-3d;
+  transform: perspective(1100px) rotateX(var(--rx)) rotateY(calc(-14deg + var(--ry)));
+  transition: transform 0.35s ease, translate 0.35s ease;
 }
+
+/* Top and bottom faces give the box its thickness */
+.box::before,
+.box::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: var(--depth);
+  background: linear-gradient(90deg, var(--box-main), var(--box-ink));
+  border: 0.4cqw solid var(--box-accent);
+  box-sizing: border-box;
+}
+.box::before { top: 0; transform-origin: top; transform: rotateX(90deg); }
+.box::after { bottom: 0; transform-origin: bottom; transform: rotateX(-90deg); }
 
 .box-large {
   width: min(300px, 74vw);
@@ -80,8 +101,14 @@
 
 .box-spine {
   position: absolute;
-  inset: 0 auto 0 0;
-  width: 6%;
+  top: 0;
+  left: 0;
+  width: var(--depth);
+  height: 100%;
+  transform-origin: left center;
+  transform: rotateY(-90deg);
+  border: 0.4cqw solid var(--gold);
+  box-sizing: border-box;
   background: linear-gradient(90deg, #000 0%, var(--box-main) 60%, #000 100%);
   border-radius: 2px 0 0 2px;
   z-index: 0;
@@ -91,7 +118,8 @@
 .box-front {
   position: absolute;
   inset: 0;
-  transform-origin: 6% 50%;
+  transform-origin: 0 50%;
+  transform: translateZ(var(--depth));
   transition: transform 0.9s cubic-bezier(0.3, 0.7, 0.2, 1);
   backface-visibility: hidden;
   z-index: 2;
@@ -110,7 +138,7 @@
 }
 
 .box-large.is-open .box-front {
-  transform: rotateY(-112deg);
+  transform: translateZ(var(--depth)) rotateY(-112deg);
 }
 
 /* Ornate corners, gilded like a Renaissance-era frame */
