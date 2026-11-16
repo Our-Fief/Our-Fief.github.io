@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Our Fief — Your Worlds, Your Stories</title>
     <link rel="stylesheet" href="./css/styles.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/games.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Cinzel:wght@400;700;900&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -13,8 +14,8 @@
         <div class="container">
             <h1>Our Fief</h1>
             <nav>
+            <a href="#games">Games</a>
             <a href="#about">About</a>
-            <a href="#projects">Projects</a>
             <a href="#merch">Merch</a>
             <a href="#contact">Contact</a>
             <a href="#philosophy">Vision</a>
@@ -30,11 +31,17 @@
         </div>
     </section>
 
+    <section id="games" class="container">
+        <h2>Games</h2>
+        <p>Pick up a box to see what's inside.</p>
+        <div class="shelf" id="game-shelf"></div>
+    </section>
+
     <section id="about" class="container">
         <h2>About Us</h2>
         <p>
             Our Fief is a game and media company focused on creating immersive worlds
-            that invite you to share ownership and shape your experience. 
+            that invite you to share ownership and shape your experience.
             We develop and publish video games, comics, films, and more to bring our shared stories to life.
         </p>
     </section>
@@ -61,12 +68,6 @@
         </p>
     </section>
 
-    <section id="projects" class="container">
-        <h2>Projects</h2>
-        <div class="project-list" id="project-list">
-        </div>
-    </section>
-
     <section id="merch" class="container">
         <h2>Merchandise</h2>
         <p>Stay tuned for exclusive t-shirts, plushies, and other gear coming soon!</p>
@@ -91,7 +92,15 @@
             <p>© 2025 Our Fief. All rights reserved.</p>
         </div>
     </footer>
-    
-    <script src="./scripts/projects.js"></script>
+
+    <div id="game-viewer" class="viewer" hidden>
+        <div class="viewer-panel" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
+            <h3 id="viewer-title" class="viewer-title"></h3>
+            <div id="viewer-stage" class="viewer-stage"></div>
+            <button id="viewer-close" class="viewer-close" type="button">Close</button>
+        </div>
+    </div>
+
+    <script src="./scripts/games.js"></script>
 </body>
 </html>

@@ -1,6 +1,41 @@
 [
   {
+    "id": "mmo",
+    "title": "Coming Soon",
+    "description": "Our next persistent, multiplayer world is taking shape. Details to come.",
+    "tagline": "Details to come",
+    "status": "In Development",
+    "platforms": [
+      "PC"
+    ],
+    "players": "Multiplayer",
+    "features": [],
+    "palette": {
+      "main": "#2b3a4f",
+      "accent": "#c9a24f",
+      "ink": "#10161f"
+    }
+  },
+  {
+    "id": "eyontyde",
     "title": "EyonTyde",
-    "description": "A fast-paced multiplayer strategy game where players evolve their units and tactics dynamically to outsmart and outmaneuver opponents in intense ever-changing battles."
+    "description": "A fast-paced multiplayer strategy game where players evolve their units and tactics dynamically to outsmart and outmaneuver opponents in intense ever-changing battles.",
+    "tagline": "Your portal to a world that evolves with you",
+    "status": "In Development",
+    "platforms": [
+      "PC"
+    ],
+    "players": "Multiplayer",
+    "features": [
+      "Evolve your units as the battle unfolds",
+      "Shift tactics on the fly",
+      "Outsmart and outmaneuver rival players",
+      "Fast, ever-changing multiplayer battles"
+    ],
+    "palette": {
+      "main": "#5b1b24",
+      "accent": "#d9ad55",
+      "ink": "#1a1009"
+    }
   }
 ]
