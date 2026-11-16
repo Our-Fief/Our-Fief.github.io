@@ -30,6 +30,14 @@
   width: 100%;
 }
 
+/* styles.css gives every button an orange hover; keep the shelf items plain */
+.shelf-item:hover,
+.shelf-item:focus,
+.shelf-item:active {
+  background: none;
+  color: inherit;
+}
+
 .shelf-item:hover .box,
 .shelf-item:focus-visible .box {
   transform: translateY(-6px) rotate(-1.5deg);
@@ -162,11 +170,7 @@
   letter-spacing: 0.12em;
   line-height: 1.1;
   text-transform: uppercase;
-  background: linear-gradient(180deg, #e7c46a, #9a6d1f);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0.4cqw 0 #3a2a10);
+  color: #7a5414;
 }
 
 .box-foot {
