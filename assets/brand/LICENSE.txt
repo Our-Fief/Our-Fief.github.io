@@ -1,3 +1,6 @@
 Discord-Logo-White.svg and .png are unmodified from Discord's brand kit (https://discord.com/branding, downloaded 2027-01-01).
 Discord's guidelines permit the logo in colour, black or white, and forbid editing, distorting or recolouring it.
 The DISCORD name and logos are trademarks of Discord Inc.
+
+patreon-symbol-white.svg is PATREON_SYMBOL_1_WHITE_RGB.svg, unmodified, from the "Brand Kit" shared on Google Drive (folder "Logo", file dated 2023-10-04, 735 bytes).
+Patreon's brand page could not be opened to confirm its terms; confirm usage rules with Patreon before going live.

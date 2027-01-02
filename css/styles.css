@@ -69,6 +69,7 @@ footer .container { display: flex; flex-wrap: wrap; justify-content: space-betwe
 footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 22px; }
 footer .community a { display: inline-block; padding: 6px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-weight: 600; }
 footer .community img { display: block; width: auto; }
+footer .community a { display: inline-flex; align-items: center; gap: 8px; }
 footer .community a:hover, footer .community a:focus-visible { background: var(--accent); color: var(--on-accent); }
 
 @media (max-width: 560px) {
