@@ -1,106 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Our Fief — Your Worlds, Your Stories</title>
-    <link rel="stylesheet" href="./css/styles.css" />
-    <link rel="stylesheet" href="./css/games.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Cinzel:wght@400;700;900&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Fief — Your Worlds, Your Stories</title>
+  <meta name="description" content="Our Fief is a game company. Every game we make is a world in one universe, built on the same six Tenets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Inter:wght@400;500;600&family=Cinzel:wght@400;700;900&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/world.css" />
+  <link rel="stylesheet" href="css/universe.css" />
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://ourfief.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Fief — Your Worlds, Your Stories" />
+  <meta property="og:description" content="Our Fief is a game company. Every game we make is a world in one universe, built on the same six Tenets." />
+  <meta property="og:url" content="https://ourfief.com/" />
+  <meta property="og:image" content="https://ourfief.com/assets/share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
+  <header>
+    <div class="container">
+      <a class="brand" href="./">Our Fief</a>
+      <nav class="site" aria-label="Site">
+        <a href="#games">Games</a>
+        <a href="#tenets">Tenets</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <div class="container">
-            <h1>Our Fief</h1>
-            <nav>
-            <a href="#games">Games</a>
-            <a href="#about">About</a>
-            <a href="#merch">Merch</a>
-            <a href="#contact">Contact</a>
-            <a href="#philosophy">Vision</a>
-            </nav>
-        </div>
-    </header>
-
-
-    <section class="hero">
-        <div class="container">
-            <h2>Building Worlds Together</h2>
-            <p>Games, stories, and gear for our shared digital fiefdom.</p>
-        </div>
-    </section>
+  <main>
+    <div id="map" data-level="universe">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="map-intro">
+        <h1 id="map-title" tabindex="-1">The Fief</h1>
+        <p>One universe. Every game we make is a world in it, with its own era and its own way to play.</p>
+      </div>
+      <ol id="trail" aria-label="You are here"></ol>
+      <div id="map-labels"></div>
+      <section id="world-card" aria-live="polite" hidden></section>
+      <nav id="fly-to" aria-label="Fly to a game"></nav>
+      <p class="map-fallback">The map couldn't load. <a href="#games">See the games instead</a>.</p>
+      <noscript><style>.map-fallback { display: block; }</style></noscript>
+    </div>
 
     <section id="games" class="container">
-        <h2>Games</h2>
-        <p>Pick up a box to see what's inside.</p>
-        <div class="shelf" id="game-shelf"></div>
+      <h2>Games</h2>
+      <div class="panels">
+        <a class="panel mmo" href="worlds/mmo.html">
+          <canvas data-look="veiled" aria-hidden="true"></canvas>
+          <div><h3>Our untitled MMO</h3><p>A persistent world, shaped by the people who play in it.</p><span>Sandbox MMO</span></div>
+        </a>
+        <a class="panel eyontyde" href="worlds/eyontyde.html">
+          <canvas data-look="ember" aria-hidden="true"></canvas>
+          <div><h3>EyonTyde</h3><p>Evolve your units and tactics as the battle unfolds.</p><span>Multiplayer strategy</span></div>
+        </a>
+        <a class="panel orrypha-engine" href="worlds/orrypha-engine.html">
+          <canvas data-look="orrery" aria-hidden="true"></canvas>
+          <div><h3>The Orrypha Engine</h3><p>Rebuild a great machine adrift in a nebula, one gear at a time.</p><span>Puzzle</span></div>
+        </a>
+        <a class="panel one-more-raid" href="worlds/one-more-raid.html">
+          <img src="assets/one-more-raid/cover.jpg" width="1600" height="900" loading="lazy" alt="" />
+          <div><h3>One More: Raid</h3><p>You should go home now. You won't, though.</p><span>Co-op looter shooter</span></div>
+        </a>
+      </div>
     </section>
 
-    <section id="about" class="container">
-        <h2>About Us</h2>
-        <p>
-            Our Fief is a game and media company focused on creating immersive worlds
-            that invite you to share ownership and shape your experience.
-            We develop and publish video games, comics, films, and more to bring our shared stories to life.
-        </p>
-    </section>
-
-    <section id="philosophy" class="container">
-        <h2>Our Vision & Values</h2>
-        <p>
-            At Our Fief, we blend the best game mechanics from legendary titles of the past
-            into new worlds we create, crafting games that are stories just as much as they are
-            experiences. Every project is built on these core tenets:
-        </p>
-        <ul class="values-list">
-            <li>Customization - Forge your own identity, shape your story.</li>
-            <li>Immersion - Worlds that live and breathe with you.</li>
-            <li>Mastery - Skill, progression, and meaningful growth.</li>
-            <li>Connection - Multiplayer experiences, shared adventures.</li>
-            <li>Endless Possibilities - Creation without limits, where players define the rules.</li>
-            <li>Exploration - Exploring means something, and players are rewarded.</li>
+    <div id="tenets">
+      <section class="container">
+        <h2>The Tenets</h2>
+        <p>The genre changes and so does the century. These six laws hold in every world we make.</p>
+        <ul>
+          <li><h3>Customization</h3><p>Forge your own identity, shape your story.</p></li>
+          <li><h3>Immersion</h3><p>Worlds that live and breathe with you.</p></li>
+          <li><h3>Mastery</h3><p>Skill, progression, and meaningful growth.</p></li>
+          <li><h3>Connection</h3><p>Multiplayer experiences, shared adventures.</p></li>
+          <li><h3>Creativity</h3><p>Creation without limits, where players define the rules.</p></li>
+          <li><h3>Exploration</h3><p>Exploring means something, and players are rewarded.</p></li>
         </ul>
-        <p>
-            Our games are for players who crave deep, immersive worlds where every action matters,
-            and every choice leaves a mark. We believe in crafting experiences that aren't just
-            games, but a shared domain, stories players can own and proudly share.
-        </p>
-    </section>
+      </section>
+    </div>
 
-    <section id="merch" class="container">
+    <section id="about" class="container pair">
+      <div>
+        <h2>About us</h2>
+        <p>Our Fief is a game and media company focused on creating immersive worlds that invite you to share ownership and shape your experience. We develop and publish video games, comics, films, and more to bring our shared stories to life.</p>
+      </div>
+      <div id="merch">
         <h2>Merchandise</h2>
         <p>Stay tuned for exclusive t-shirts, plushies, and other gear coming soon!</p>
+      </div>
     </section>
 
     <section id="contact" class="container">
-        <h2>Contact</h2>
-        <p>Questions? Collaborations? Reach out!</p>
-        <form action="mailto:contact@ourfief.com" method="post" enctype="text/plain">
-            <label for="name">Name:</label><br/>
-            <input type="text" id="name" name="name" required /><br/>
-            <label for="email">Email:</label><br/>
-            <input type="email" id="email" name="email" required /><br/>
-            <label for="message">Message:</label><br/>
-            <textarea id="message" name="message" rows="4" required></textarea><br/>
-            <button type="submit">Send</button>
-        </form>
+      <h2>Contact</h2>
+      <p>Questions? Collaborations? Reach out!</p>
+      <form action="mailto:contact@ourfief.com" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
     </section>
+  </main>
 
-    <footer>
-        <div class="container">
-            <p>© 2025 Our Fief. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <div id="game-viewer" class="viewer" hidden>
-        <div class="viewer-panel" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
-            <h3 id="viewer-title" class="viewer-title"></h3>
-            <div id="viewer-stage" class="viewer-stage"></div>
-            <button id="viewer-close" class="viewer-close" type="button">Close</button>
-        </div>
+  <footer>
+    <div class="container">
+      <p>© 2025–2027 Our Fief. All rights reserved.</p>
+      <ul><li><a href="worlds/mmo.html">Our untitled MMO</a></li><li><a href="worlds/eyontyde.html">EyonTyde</a></li><li><a href="worlds/orrypha-engine.html">The Orrypha Engine</a></li><li><a href="worlds/one-more-raid.html">One More: Raid</a></li></ul>
     </div>
+  </footer>
 
-    <script src="./scripts/games.js"></script>
+  <script type="module" src="scripts/world.js"></script>
+  <script type="module" src="scripts/universe.js"></script>
 </body>
 </html>

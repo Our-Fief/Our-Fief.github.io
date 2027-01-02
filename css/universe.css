@@ -1,0 +1,64 @@
+/* Home page: the map and the Tenets */
+#map { --edge: max(16px, 3vw, calc((100% - 1180px) / 2 + 3vw)); position: relative; height: calc(100svh - var(--bar)); min-height: 500px; max-height: 1000px; overflow: hidden; scroll-margin-top: var(--bar); background: radial-gradient(ellipse at 55% 55%, #15111f, var(--ground) 70%); }
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.map-intro { position: absolute; top: clamp(20px, 5vh, 56px); left: var(--edge); max-width: 460px; transition: opacity .3s; }
+.map-intro p { margin-top: 10px; color: var(--soft); font-size: 17px; }
+#map:not([data-level=universe]) .map-intro { opacity: 0; visibility: hidden; }
+
+#trail { position: absolute; top: 18px; left: var(--edge); z-index: 3; list-style: none; display: flex; flex-wrap: wrap; }
+#map[data-level=universe] #trail { display: none; }
+#trail li { line-height: 44px; }
+#trail li + li::before { content: '›'; margin-inline: 10px; color: var(--soft); }
+#trail a { display: inline-block; }
+
+.map-label { position: absolute; top: 0; left: 0; z-index: 2; text-align: center; text-decoration: none; color: var(--ink); text-shadow: 0 1px 6px #000, 0 0 2px #000; }
+.map-label strong { display: block; font: 400 21px/1.2 var(--display); }
+.map-label span { display: block; font-size: 14px; line-height: 1.35; color: var(--soft); }
+.map-label:hover strong, .map-label:focus-visible strong { color: var(--accent); }
+
+#world-card { position: absolute; z-index: 3; right: max(16px, 5vw); top: calc(50% - 32px); translate: 0 -50%; width: min(400px, 42vw); animation: arrive .5s .9s both; }
+#world-card p { margin-top: 12px; }
+#world-card dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 18px; margin-block: 20px 24px; }
+#world-card dt { color: var(--soft); }
+@keyframes arrive { from { opacity: 0; } }
+
+#fly-to { position: absolute; z-index: 3; inset: auto 0 0; display: grid; grid-template-columns: repeat(4, 1fr); background: rgba(7, 6, 11, .82); border-top: 1px solid var(--line); }
+#fly-to a { padding: 11px 16px; color: var(--ink); font-weight: 500; line-height: 1.35; text-decoration: none; border-top: 2px solid transparent; }
+#fly-to a + a { border-left: 1px solid var(--line); }
+#fly-to a span { display: block; font-size: 14px; font-weight: 400; color: var(--soft); }
+#fly-to a:hover, #fly-to a[aria-current] { background: var(--raised); color: var(--accent); }
+.map-fallback { display: none; position: absolute; left: var(--edge); top: 50%; font-size: 18px; }
+.map-failed .map-fallback { display: block; }
+.map-failed :is(#sky, #fly-to) { display: none; }
+
+.panels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
+.panel { position: relative; overflow: hidden; display: flex; align-items: flex-end; aspect-ratio: 16 / 10; background: var(--raised); color: var(--ink); text-decoration: none; }
+.panel canvas { position: absolute; width: 82%; aspect-ratio: 1; top: -24%; right: -14%; transition: scale .5s; }
+.panel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale .5s; }
+.panel:is(:hover, :focus-visible) :is(canvas, img) { scale: 1.04; }
+.panel div { position: relative; width: 100%; padding: 72px 24px 20px; background: linear-gradient(transparent, var(--ground) 62%); }
+.panel h3 { font-size: clamp(28px, 3vw, 38px); }
+.panel p { margin-top: 6px; }
+.panel span { display: block; margin-top: 4px; color: var(--accent); }
+
+#tenets { background: #1a1420; }
+#tenets ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 44px; margin-top: 44px; }
+#tenets li p { margin-top: 6px; color: var(--soft); }
+#tenets h3 { color: var(--accent); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 72px; }
+.pair p { margin-top: 12px; max-width: 60ch; color: var(--soft); }
+
+@media (max-width: 800px) { #tenets ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 719px) {
+  #map { height: 860px; max-height: none; }
+  .map-intro p { font-size: 16px; }
+  #world-card { inset: auto 0 118px; translate: none; width: auto; padding-inline: 16px; }
+  #world-card dl { margin-block: 12px 14px; gap: 2px 16px; }
+  #fly-to { grid-template-columns: 1fr 1fr; }
+  #fly-to a { padding: 7px 12px; font-size: 15px; }
+  #fly-to a:nth-child(3) { border-left: 0; }
+  .pair, .panels { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) { #tenets ul { grid-template-columns: 1fr; gap: 24px; } }
+@media (prefers-reduced-motion: reduce) { #world-card { animation: none; } .panel :is(canvas, img) { transition: none; } }

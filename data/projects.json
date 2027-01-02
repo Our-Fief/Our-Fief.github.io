@@ -1,41 +1,38 @@
 [
   {
     "id": "mmo",
-    "title": "Coming Soon",
-    "description": "Our next persistent, multiplayer world is taking shape. Details to come.",
-    "tagline": "Details to come",
-    "status": "In Development",
-    "platforms": [
-      "PC"
-    ],
+    "title": "Our untitled MMO",
+    "description": "A persistent, multiplayer world is taking shape. What gets built, who holds what, and how the story unfolds will be up to the people who play.",
+    "genre": "Sandbox MMO",
+    "era": "Era not yet told",
     "players": "Multiplayer",
-    "features": [],
-    "palette": {
-      "main": "#2b3a4f",
-      "accent": "#c9a24f",
-      "ink": "#10161f"
-    }
+    "page": "worlds/mmo.html"
   },
   {
     "id": "eyontyde",
     "title": "EyonTyde",
     "description": "A fast-paced multiplayer strategy game where players evolve their units and tactics dynamically to outsmart and outmaneuver opponents in intense ever-changing battles.",
-    "tagline": "Your portal to a world that evolves with you",
-    "status": "In Development",
-    "platforms": [
-      "PC"
-    ],
+    "genre": "Multiplayer strategy",
+    "era": "Era not yet told",
     "players": "Multiplayer",
-    "features": [
-      "Evolve your units as the battle unfolds",
-      "Shift tactics on the fly",
-      "Outsmart and outmaneuver rival players",
-      "Fast, ever-changing multiplayer battles"
-    ],
-    "palette": {
-      "main": "#5b1b24",
-      "accent": "#d9ad55",
-      "ink": "#1a1009"
-    }
+    "page": "worlds/eyontyde.html"
+  },
+  {
+    "id": "orrypha-engine",
+    "title": "The Orrypha Engine",
+    "description": "Deep within a nebula drifts the station you've been searching for. Dock, explore, and rebuild the great engine inside, one gear at a time.",
+    "genre": "Puzzle",
+    "era": "Age of starships",
+    "players": "Single player",
+    "page": "worlds/orrypha-engine.html"
+  },
+  {
+    "id": "one-more-raid",
+    "title": "One More: Raid",
+    "description": "Raid trains, warships and a very bad hospital with up to three friends. Go home rich, or go one more and lose your pants.",
+    "genre": "Co-op looter shooter",
+    "era": "Modern day",
+    "players": "1 to 4",
+    "page": "worlds/one-more-raid.html"
   }
 ]

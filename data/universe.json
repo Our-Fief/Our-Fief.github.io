@@ -1,0 +1,38 @@
+{
+  "galaxies": [
+    {
+      "id": "first-light",
+      "name": "Unnamed galaxy",
+      "hue": 158,
+      "tilt": -0.35,
+      "wide": [-0.52, 0.3],
+      "tall": [-0.42, 0.37],
+      "worlds": [
+        { "game": "mmo", "name": "Unnamed world", "look": "veiled", "at": [0.42, -0.3], "address": "Not yet named" }
+      ]
+    },
+    {
+      "id": "orrypha",
+      "name": "Orrypha",
+      "hue": 42,
+      "tilt": 0.25,
+      "wide": [0.08, 0.06],
+      "tall": [0.34, -0.04],
+      "worlds": [
+        { "game": "eyontyde", "name": "Unnamed world", "look": "ember", "at": [-0.5, 0.25], "address": "Orrypha" },
+        { "game": "orrypha-engine", "name": "Kaet", "look": "orrery", "at": [0.5, -0.3], "address": "Nytheris, Orrypha, Calyth Prime" }
+      ]
+    },
+    {
+      "id": "last-stop",
+      "name": "Unnamed galaxy",
+      "hue": 14,
+      "tilt": 0.5,
+      "wide": [0.66, 0.34],
+      "tall": [0.34, 0.65],
+      "worlds": [
+        { "game": "one-more-raid", "name": "Unnamed world", "look": "citylit", "at": [-0.4, -0.35], "address": "Not yet named" }
+      ]
+    }
+  ]
+}
