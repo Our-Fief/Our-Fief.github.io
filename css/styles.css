@@ -57,7 +57,7 @@ button[type=submit] { justify-self: start; margin-top: 16px; }
   mask: url('../assets/tenets/Honeycomb_Blue.png') center / 100% 100%;
 }
 .tenet::after { background: var(--ink); -webkit-mask: var(--symbol) center / contain no-repeat; mask: var(--symbol) center / contain no-repeat; }
-.customization { --symbol: url('../assets/tenets/Wrench.png'); }
+.identity { --symbol: url('../assets/tenets/Wrench.png'); }
 .immersion { --symbol: url('../assets/tenets/Planet.png'); }
 .mastery { --symbol: url('../assets/tenets/SpaceShip_Flight.png'); }
 .connection { --symbol: url('../assets/tenets/Transmitter.png'); }
