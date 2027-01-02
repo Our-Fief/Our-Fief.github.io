@@ -46,6 +46,24 @@ label { font-weight: 500; margin-top: 10px; }
 input, textarea { width: 100%; padding: 11px 12px; font: inherit; color: var(--ink); background: var(--raised); border: 1px solid #5d574e; border-radius: 4px; }
 button[type=submit] { justify-self: start; margin-top: 16px; }
 
+/* Tenet badges. The images are untouched originals; these rules only tint them.
+   The frame takes the page's accent colour and the symbol takes its text colour. */
+.tenet { position: relative; display: block; width: 112px; aspect-ratio: 512 / 507; margin-bottom: 8px; }
+.tenet::before, .tenet::after { content: ''; position: absolute; inset: 0; }
+.tenet::before {
+  background: url('../assets/tenets/Honeycomb_Blue.png') center / 100% 100% var(--accent);
+  background-blend-mode: luminosity;
+  -webkit-mask: url('../assets/tenets/Honeycomb_Blue.png') center / 100% 100%;
+  mask: url('../assets/tenets/Honeycomb_Blue.png') center / 100% 100%;
+}
+.tenet::after { background: var(--ink); -webkit-mask: var(--symbol) center / contain no-repeat; mask: var(--symbol) center / contain no-repeat; }
+.customization { --symbol: url('../assets/tenets/Wrench.png'); }
+.immersion { --symbol: url('../assets/tenets/Planet.png'); }
+.mastery { --symbol: url('../assets/tenets/SpaceShip_Flight.png'); }
+.connection { --symbol: url('../assets/tenets/Transmitter.png'); }
+.creativity { --symbol: url('../assets/tenets/Spiral.png'); }
+.exploration { --symbol: url('../assets/tenets/Telescope.png'); }
+
 footer { border-top: 1px solid var(--line); padding-block: 32px; color: var(--soft); }
 footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; }
 footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 22px; }

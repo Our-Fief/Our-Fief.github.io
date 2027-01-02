@@ -1,0 +1,5 @@
+These images are unmodified files from "Space Game Icon Set" by FlexUnit.
+https://flexunit.itch.io/space-game-icon-set
+License: Creative Commons Zero v1.0 Universal (as stated on that page, 2027-01-01).
+https://creativecommons.org/publicdomain/zero/1.0/
+The colours on the site come from the .tenet rule in css/styles.css.
