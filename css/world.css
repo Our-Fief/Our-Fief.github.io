@@ -34,3 +34,12 @@
   .shots { grid-template-columns: 1fr; }
   .poster > img { height: 56vw; }
 }
+
+/* Where to get it */
+.where { padding-block: 40px 8px; }
+.where .state { font: 400 22px/1.25 var(--display); color: var(--accent); margin-top: 8px; }
+.where p { margin-top: 12px; max-width: 60ch; color: var(--soft); }
+.where a { color: var(--accent); }
+.stores { list-style: none; margin-top: 16px; display: grid; gap: 10px; }
+.stores a { font-weight: 600; font-size: 18px; }
+.stores span { color: var(--soft); margin-left: 10px; }
